@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexus Infinity Corporation — Estructura Corporativa Holding Bolivia</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#f7f6f2; --bg2:#eeede8; --bg3:#e5e4de;
+  --surface:#fff; --surface2:#faf9f6;
+  --border:rgba(0,0,0,0.08); --border2:rgba(0,0,0,0.14);
+  --text:#16140f; --text2:#5a5749; --text3:#9c9989;
+  --ink:#16140f;
+  --gold:#7a5c14; --gold2:#a07820; --gold-mid:#c9a84c;
+  --gold-dim:rgba(122,92,20,0.07); --gold-line:rgba(122,92,20,0.22);
+  --teal:#0c6b50; --teal-dim:rgba(12,107,80,0.07);
+  --blue:#17509a; --blue-dim:rgba(23,80,154,0.07);
+  --coral:#a03820; --coral-dim:rgba(160,56,32,0.07);
+  --amber:#8a5808; --amber-dim:rgba(138,88,8,0.07);
+  --green:#245e30; --green-dim:rgba(36,94,48,0.07);
+  --purple:#483890; --purple-dim:rgba(72,56,144,0.07);
+  --red:#9e2a2a; --red-dim:rgba(158,42,42,0.07);
+  --font-display:'Cormorant Garamond',Georgia,serif;
+  --font-body:'Outfit',sans-serif;
+  --font-mono:'JetBrains Mono',monospace;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:14px;line-height:1.6;min-height:100vh;}
+
+/* ── BANNER ── */
+.consultant-banner{background:var(--ink);color:#c8c4b8;padding:10px 52px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.cb-left{display:flex;align-items:center;gap:12px;}
+.cb-logo{width:30px;height:30px;border:1.5px solid rgba(201,168,76,0.45);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.cb-wordmark{font-family:var(--font-display);font-size:16px;font-weight:600;letter-spacing:0.03em;color:#e8e0cc;}
+.cb-wordmark span{color:var(--gold-mid);}
+.cb-divider{width:1px;height:18px;background:rgba(255,255,255,0.12);}
+.cb-role{font-size:10px;font-family:var(--font-mono);letter-spacing:0.11em;color:rgba(200,196,184,0.55);text-transform:uppercase;}
+.cb-right{display:flex;align-items:center;gap:14px;}
+.cb-right span{font-size:10px;font-family:var(--font-mono);color:rgba(200,196,184,0.4);letter-spacing:0.05em;}
+.cb-dot{width:3px;height:3px;border-radius:50%;background:rgba(201,168,76,0.4);}
+
+/* ── HEADER ── */
+header{background:var(--surface);border-bottom:2px solid var(--bg2);padding:30px 52px 26px;display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:20px;position:relative;}
+header::before{content:'';position:absolute;bottom:-2px;left:0;width:220px;height:2px;background:var(--gold-mid);opacity:0.6;}
+.h-eyebrow{font-size:10px;font-family:var(--font-mono);letter-spacing:0.13em;color:var(--gold2);text-transform:uppercase;margin-bottom:7px;}
+header h1{font-family:var(--font-display);font-size:36px;font-weight:700;color:var(--text);letter-spacing:-0.02em;line-height:1.05;}
+header h1 em{font-style:italic;color:var(--gold);}
+header p{margin-top:6px;font-size:12px;color:var(--text3);font-weight:300;}
+.header-badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center;}
+.hbadge{font-size:10px;font-family:var(--font-mono);padding:4px 9px;border-radius:3px;border:1px solid var(--border2);color:var(--text3);letter-spacing:0.04em;background:var(--bg2);}
+.hbadge.gold{border-color:var(--gold-line);color:var(--gold);background:var(--gold-dim);}
+.hbadge.dark{border-color:rgba(22,20,15,0.22);color:var(--ink);background:rgba(22,20,15,0.05);}
+
+/* ── MAIN ── */
+main{padding:40px 52px 80px;max-width:1400px;margin:0 auto;}
+.sec-title{font-size:10px;font-family:var(--font-mono);letter-spacing:0.13em;text-transform:uppercase;color:var(--text3);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+.sec-title::after{content:'';flex:1;height:1px;background:var(--border2);}
+
+/* ── FLOW ── */
+.flow-wrapper{display:flex;flex-direction:column;align-items:center;}
+.level-single{width:100%;max-width:620px;}
+.level-holding{width:100%;max-width:680px;}
+.level-nexus{width:100%;max-width:680px;}
+.level-srls{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;width:100%;}
+
+/* ── CONNECTORS ── */
+.connector{display:flex;flex-direction:column;align-items:center;padding:2px 0;}
+.conn-line{width:1px;height:26px;background:linear-gradient(180deg,var(--border2) 0%,var(--gold-mid) 100%);opacity:0.5;}
+.conn-label{font-size:9px;font-family:var(--font-mono);color:var(--text3);letter-spacing:0.06em;padding:2px 8px;border:1px solid var(--border2);border-radius:3px;background:var(--surface);white-space:nowrap;margin:3px 0;}
+.conn-arrow{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid var(--border2);opacity:0.55;}
+.fan-connector{width:100%;height:48px;position:relative;margin:2px 0;}
+.fan-connector svg{width:100%;height:100%;overflow:visible;}
+
+/* ── PILLS ── */
+.nc-pills{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px;}
+.pill{font-size:9px;font-family:var(--font-mono);padding:3px 7px;border-radius:3px;border:1px solid;letter-spacing:0.02em;}
+.pill-gold  {border-color:var(--gold-line);color:var(--gold);background:var(--gold-dim);}
+.pill-ink   {border-color:rgba(22,20,15,0.18);color:var(--ink);background:rgba(22,20,15,0.04);}
+.pill-teal  {border-color:rgba(12,107,80,0.22);color:var(--teal);background:var(--teal-dim);}
+.pill-blue  {border-color:rgba(23,80,154,0.2);color:var(--blue);background:var(--blue-dim);}
+.pill-amber {border-color:rgba(138,88,8,0.22);color:var(--amber);background:var(--amber-dim);}
+.pill-coral {border-color:rgba(160,56,32,0.22);color:var(--coral);background:var(--coral-dim);}
+.pill-green {border-color:rgba(36,94,48,0.22);color:var(--green);background:var(--green-dim);}
+.pill-purple{border-color:rgba(72,56,144,0.2);color:var(--purple);background:var(--purple-dim);}
+.pill-muted {border-color:var(--border2);color:var(--text3);background:var(--bg2);}
+.pill-red   {border-color:rgba(158,42,42,0.2);color:var(--red);background:var(--red-dim);}
+
+/* ── COMPANY CARD (expandable) ── */
+.company-card{
+  background:var(--surface);
+  border:1px solid var(--border2);
+  border-radius:12px;
+  overflow:hidden;
+  transition:box-shadow 0.2s;
+}
+.company-card:hover{box-shadow:0 4px 24px rgba(0,0,0,0.09);}
+
+/* accent left borders */
+.acc-gold  {border-left:4px solid var(--gold-mid);}
+.acc-ink   {border-left:4px solid var(--ink);background:#fdfcf9;}
+.acc-teal  {border-left:4px solid var(--teal);}
+.acc-blue  {border-left:4px solid var(--blue);}
+.acc-amber {border-left:4px solid var(--amber);}
+.acc-coral {border-left:4px solid var(--coral);}
+.acc-green {border-left:4px solid var(--green);}
+.acc-purple{border-left:4px solid var(--purple);}
+
+/* card header (always visible, clickable) */
+.card-header{
+  padding:16px 20px;
+  cursor:pointer;
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:12px;
+  user-select:none;
+}
+.card-header:hover .chevron{opacity:1;}
+.ch-left{flex:1;}
+.nc-tag{font-size:9px;font-family:var(--font-mono);letter-spacing:0.1em;color:var(--text3);margin-bottom:4px;text-transform:uppercase;}
+.nc-name{font-family:var(--font-display);font-size:20px;font-weight:700;color:var(--text);line-height:1.15;}
+.level-srls .nc-name{font-size:15px;}
+.nc-sub{font-size:11px;color:var(--text2);margin-top:3px;font-weight:300;}
+.chevron{
+  width:24px;height:24px;border-radius:50%;
+  border:1px solid var(--border2);
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;margin-top:4px;
+  opacity:0.5;transition:opacity 0.2s,transform 0.3s;
+  color:var(--text3);font-size:12px;
+}
+.company-card.open .chevron{transform:rotate(180deg);opacity:1;}
+
+/* card body (collapsible) */
+.card-body{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 0.45s cubic-bezier(0.4,0,0.2,1);
+}
+.company-card.open .card-body{max-height:2000px;}
+.card-body-inner{
+  padding:0 20px 20px;
+  border-top:1px solid var(--border);
+}
+
+/* inside the card body */
+.cb-section{margin-top:16px;}
+.cb-section-title{
+  font-size:9px;font-family:var(--font-mono);
+  letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--text3);margin-bottom:10px;
+  display:flex;align-items:center;gap:8px;
+}
+.cb-section-title::after{content:'';flex:1;height:1px;background:var(--border);}
+
+/* function rows */
+.fn-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.fn-item{
+  background:var(--surface2);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:10px 12px;
+}
+.fn-item .fn-title{font-size:12px;font-weight:500;color:var(--text);margin-bottom:3px;}
+.fn-item .fn-desc{font-size:11px;color:var(--text3);line-height:1.5;}
+
+/* single-col function items for narrow cards */
+.fn-grid-1{display:grid;grid-template-columns:1fr;gap:8px;}
+
+/* operations flow */
+.ops-flow{display:flex;flex-direction:column;gap:6px;margin-top:4px;}
+.ops-step{
+  display:flex;align-items:flex-start;gap:10px;
+  padding:8px 12px;
+  background:var(--surface2);
+  border:1px solid var(--border);
+  border-radius:6px;
+}
+.ops-num{
+  width:20px;height:20px;border-radius:50%;
+  background:var(--bg3);border:1px solid var(--border2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:9px;font-family:var(--font-mono);color:var(--text3);
+  flex-shrink:0;margin-top:1px;
+}
+.ops-text{font-size:11px;color:var(--text2);line-height:1.5;}
+.ops-text strong{color:var(--text);font-weight:500;}
+
+/* fiscal row inside card */
+.fiscal-mini{
+  background:var(--surface2);
+  border:1px solid var(--border);
+  border-radius:8px;
+  overflow:hidden;
+}
+.fm-row{
+  display:grid;grid-template-columns:1fr auto;
+  gap:12px;padding:7px 12px;
+  border-bottom:1px solid var(--border);
+  align-items:center;
+  font-size:11px;
+}
+.fm-row:last-child{border-bottom:none;}
+.fm-label{color:var(--text2);}
+.fm-value{font-family:var(--font-mono);font-weight:500;font-size:11px;text-align:right;white-space:nowrap;}
+.fm-value.pos{color:var(--green);}
+.fm-value.neg{color:var(--red);}
+.fm-value.neu{color:var(--amber);}
+.fm-value.gld{color:var(--gold);}
+
+/* contracts inside card */
+.contract-mini{
+  background:var(--surface2);border:1px solid var(--border);
+  border-radius:6px;padding:10px 12px;
+}
+.cm-title{font-size:12px;font-weight:500;color:var(--text);margin-bottom:3px;}
+.cm-desc{font-size:11px;color:var(--text3);line-height:1.5;}
+
+/* srls grid detail */
+.level-srls .fn-grid{grid-template-columns:1fr;}
+
+/* ── FISCAL TABLE ── */
+.fiscal-card{background:var(--surface);border:1px solid var(--border2);border-radius:10px;overflow:hidden;}
+.fiscal-header{padding:14px 20px;border-bottom:1px solid var(--border2);display:flex;justify-content:space-between;align-items:center;background:var(--surface2);}
+.fiscal-header h3{font-family:var(--font-display);font-size:16px;font-weight:600;color:var(--text);}
+.fiscal-header span{font-size:10px;font-family:var(--font-mono);color:var(--text3);}
+.fiscal-row{display:grid;grid-template-columns:1fr 132px 1fr;gap:12px;padding:10px 20px;border-bottom:1px solid var(--border);align-items:start;transition:background 0.15s;}
+.fiscal-row:hover{background:var(--surface2);}
+.fiscal-row:last-child{border-bottom:none;}
+.fiscal-row.highlight{background:rgba(122,92,20,0.04);}
+.fiscal-row.total{background:rgba(36,94,48,0.04);border-top:1px solid rgba(36,94,48,0.15);}
+.fiscal-row.nexus-row{background:rgba(22,20,15,0.025);}
+.fr-label{font-size:12px;color:var(--text2);}
+.fr-value{font-size:12px;font-family:var(--font-mono);font-weight:500;text-align:right;}
+.fr-note{font-size:11px;color:var(--text3);line-height:1.4;}
+.fr-value.pos{color:var(--green);} .fr-value.neg{color:var(--red);}
+.fr-value.neu{color:var(--amber);} .fr-value.base{color:var(--gold);}
+
+/* ── METRICS ── */
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:32px;}
+.metric-card{background:var(--surface);border:1px solid var(--border2);border-radius:10px;padding:16px 18px;}
+.m-label{font-size:9px;font-family:var(--font-mono);color:var(--text3);letter-spacing:0.09em;text-transform:uppercase;}
+.m-value{font-family:var(--font-display);font-size:26px;font-weight:700;margin-top:4px;line-height:1;color:var(--text);}
+.m-note{font-size:11px;color:var(--text3);margin-top:4px;}
+
+/* ── BARS ── */
+.flow-svg-wrap{background:var(--surface);border:1px solid var(--border2);border-radius:10px;padding:22px;overflow-x:auto;}
+.compare-bar{margin-top:14px;}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+.bar-label{font-size:11px;color:var(--text2);width:130px;flex-shrink:0;}
+.bar-track{flex:1;height:28px;background:var(--bg2);border-radius:4px;overflow:hidden;}
+.bar-fill{height:100%;border-radius:4px;display:flex;align-items:center;padding:0 10px;font-size:11px;font-family:var(--font-mono);font-weight:500;transition:width 1.2s cubic-bezier(0.4,0,0.2,1);}
+.bar-fill.old{background:rgba(158,42,42,0.1);color:var(--red);border:1px solid rgba(158,42,42,0.2);}
+.bar-fill.new{background:rgba(36,94,48,0.09);color:var(--green);border:1px solid rgba(36,94,48,0.2);}
+
+/* ── 2-col / 3-col ── */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px;}
+.three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;}
+
+/* ── CONTRACT CARDS ── */
+.contract-card{background:var(--surface);border:1px solid var(--border2);border-radius:10px;padding:18px 20px;transition:box-shadow 0.2s;cursor:pointer;}
+.contract-card:hover{box-shadow:0 3px 16px rgba(0,0,0,0.07);}
+.cc-num{font-size:36px;font-family:var(--font-display);font-weight:700;opacity:0.06;line-height:1;margin-bottom:-5px;}
+.cc-title{font-family:var(--font-display);font-size:16px;font-weight:600;color:var(--text);margin-bottom:3px;}
+.cc-sub{font-size:11px;color:var(--text2);margin-bottom:8px;font-weight:300;}
+.cc-detail{font-size:11px;color:var(--text3);line-height:1.6;}
+
+/* ── WARNINGS ── */
+.warnings-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px;}
+.warn-card{background:var(--surface);border:1px solid rgba(158,42,42,0.15);border-radius:10px;padding:16px 18px;}
+.w-icon{font-size:16px;margin-bottom:7px;}
+.w-title{font-size:13px;font-weight:500;color:var(--text);margin-bottom:4px;}
+.w-text{font-size:11px;color:var(--text3);line-height:1.6;}
+
+/* ── STEPS ── */
+.steps-list{display:flex;flex-direction:column;}
+.step-item{display:grid;grid-template-columns:32px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--border);align-items:start;}
+.step-item:last-child{border-bottom:none;}
+.step-num{width:32px;height:32px;border-radius:50%;background:var(--bg2);border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;font-size:11px;font-family:var(--font-mono);color:var(--text3);flex-shrink:0;margin-top:2px;}
+.s-title{font-size:13px;font-weight:500;color:var(--text);}
+.s-desc{font-size:11px;color:var(--text3);margin-top:2px;line-height:1.5;}
+
+/* ── TOOLTIP ── */
+.tooltip{position:fixed;background:var(--ink);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:8px 12px;font-size:11px;color:#c8c4b8;pointer-events:none;opacity:0;transition:opacity 0.15s;z-index:1000;max-width:240px;line-height:1.5;}
+.tooltip.show{opacity:1;}
+
+/* ── FOOTER ── */
+footer{background:var(--surface);border-top:1px solid var(--border2);padding:20px 52px;}
+.footer-top{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--border);margin-bottom:14px;}
+.footer-logo{width:30px;height:30px;background:var(--ink);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.fb-name{font-family:var(--font-display);font-size:15px;font-weight:600;color:var(--text2);}
+.fb-name span{color:var(--gold);}
+.fb-tag{font-size:10px;color:var(--text3);font-family:var(--font-mono);letter-spacing:0.05em;}
+.footer-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+.footer-bottom span{font-size:10px;color:var(--text3);font-family:var(--font-mono);letter-spacing:0.03em;}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+.anim{animation:fadeUp 0.5s ease both;}
+.anim-d1{animation-delay:0.04s;} .anim-d2{animation-delay:0.1s;}
+.anim-d3{animation-delay:0.18s;} .anim-d4{animation-delay:0.27s;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:960px){
+  .consultant-banner,header,main,footer{padding-left:18px;padding-right:18px;}
+  .level-srls{grid-template-columns:repeat(2,1fr);}
+  .two-col,.three-col,.warnings-grid,.metrics-grid{grid-template-columns:1fr;}
+  .fn-grid{grid-template-columns:1fr;}
+  .cb-right{display:none;}
+  .fiscal-row{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<div class="tooltip" id="tooltip"></div>
+
+<!-- ══ BANNER ══ -->
+<div class="consultant-banner">
+  <div class="cb-left">
+    <div class="cb-logo">
+      <svg viewBox="0 0 16 16" fill="none" width="17" height="17">
+        <path d="M2 13V3l5 7V3" stroke="#c9a84c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.5 8c0-1.38 1.12-2.5 2.5-2.5" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M13 5.5c1.38 0 2.5 1.12 2.5 2.5S14.38 10.5 13 10.5c-1.38 0-2.5-1.12-2.5-2.5" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M10.5 10.5c0 1.38 1.12 2.5 2.5 2.5" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="cb-wordmark">Nexus <span>Infinity</span> Corporation</div>
+    <div class="cb-divider"></div>
+    <div class="cb-role">Corporate &amp; Tax Consultant · 50 Years of Experience</div>
+  </div>
+  <div class="cb-right">
+    <span>La Paz, Bolivia</span><div class="cb-dot"></div>
+    <span>Wyoming LLC Specialists</span><div class="cb-dot"></div>
+    <span>Holding Structures</span><div class="cb-dot"></div>
+    <span>Confidential · 2025</span>
+  </div>
+</div>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <div>
+    <div class="h-eyebrow">Informe de Estructuración Corporativa · Sector Restaurantero</div>
+    <h1>Estructura <em>Holding</em> &amp; Operadoras<br>Bolivia · Wyoming LLC</h1>
+    <p>Arquitectura holding + operadoras · Wyoming LLC + Nexus Infinity Corporation · Optimización fiscal inteligente · Haz clic en cada empresa para ver su funcionamiento</p>
+  </div>
+  <div class="header-badges">
+    <span class="hbadge gold">La Paz, Bolivia</span>
+    <span class="hbadge dark">Wyoming LLC</span>
+    <span class="hbadge">3–5 Restaurantes</span>
+    <span class="hbadge">IUE · IT · IVA</span>
+    <span class="hbadge">Actualizado 2025</span>
+  </div>
+</header>
+
+<main>
+
+<!-- ══════════════════════════════════════
+     01 · ARQUITECTURA CORPORATIVA
+══════════════════════════════════════ -->
+<div class="sec-title">01 · Arquitectura corporativa completa — clic en cada empresa para ver su funcionamiento</div>
+
+<div class="flow-wrapper">
+
+  <!-- ─── NIVEL 0: PROPIETARIO ─── -->
+  <div class="level-single anim anim-d1">
+    <div class="company-card acc-gold" onclick="toggle(this)">
+      <div class="card-header">
+        <div class="ch-left">
+          <div class="nc-tag">NIVEL 0 · PROPIETARIO</div>
+          <div class="nc-name">Juan Pérez García</div>
+          <div class="nc-sub">Persona natural · ciudadano boliviano · propietario único del grupo</div>
+          <div class="nc-pills">
+            <span class="pill pill-gold">Control total</span>
+            <span class="pill pill-muted">Persona natural</span>
+          </div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="card-body">
+        <div class="card-body-inner">
+          <div class="cb-section">
+            <div class="cb-section-title">¿Qué hace y qué rol cumple?</div>
+            <div class="fn-grid">
+              <div class="fn-item">
+                <div class="fn-title">Propietario final</div>
+                <div class="fn-desc">Es el beneficiario último (UBO) de toda la estructura. No opera directamente ninguna empresa del grupo.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Control vía LLC Wyoming</div>
+                <div class="fn-desc">Su participación en el grupo se ejerce a través de la LLC de Wyoming, no directamente en Bolivia, lo que protege su patrimonio personal.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Separación patrimonial</div>
+                <div class="fn-desc">Sus bienes personales están desvinculados de los activos empresariales. Una demanda contra un restaurante no puede llegar a sus cuentas personales.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Beneficios tributarios</div>
+                <div class="fn-desc">No recibe salario ni dividendo directo de las operadoras. Los retornos llegan a la LLC Wyoming, donde no hay impuesto federal USA.</div>
+              </div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Lo que se realizará</div>
+            <div class="ops-flow">
+              <div class="ops-step"><div class="ops-num">1</div><div class="ops-text"><strong>Registrar EIN en el IRS</strong> — número de identificación fiscal para la LLC Wyoming. Trámite remoto en 2–4 semanas vía Form SS-4.</div></div>
+              <div class="ops-step"><div class="ops-num">2</div><div class="ops-text"><strong>Declarar UBO</strong> — en Bolivia, ante Fundempresa, como beneficiario final de la Holding S.A. según Ley 393 ASFI.</div></div>
+              <div class="ops-step"><div class="ops-num">3</div><div class="ops-text"><strong>Firmar los contratos intercompany</strong> — en representación de la LLC Wyoming como parte contratante frente a la Holding boliviana.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="connector anim anim-d1"><div class="conn-line"></div><div class="conn-label">Socio único (100%)</div><div class="conn-arrow"></div></div>
+
+  <!-- ─── NIVEL 1: LLC WYOMING ─── -->
+  <div class="level-single anim anim-d1">
+    <div class="company-card acc-gold" onclick="toggle(this)">
+      <div class="card-header">
+        <div class="ch-left">
+          <div class="nc-tag">NIVEL 1 · CÚPULA INTERNACIONAL · WYOMING, EE.UU.</div>
+          <div class="nc-name">Gastro Holdings LLC</div>
+          <div class="nc-sub">Single Member LLC · Wyoming · Disregarded entity (IRS) · $0 impuesto federal USA</div>
+          <div class="nc-pills">
+            <span class="pill pill-gold">$0 impuesto federal USA</span>
+            <span class="pill pill-muted">Anonimato registral</span>
+            <span class="pill pill-muted">Cuenta Mercury / Relay</span>
+          </div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="card-body">
+        <div class="card-body-inner">
+          <div class="cb-section">
+            <div class="cb-section-title">¿Qué es y cómo funciona?</div>
+            <div class="fn-grid">
+              <div class="fn-item">
+                <div class="fn-title">Disregarded entity (IRS)</div>
+                <div class="fn-desc">Al tener un solo miembro extranjero no residente, el IRS la trata como entidad ignorada (pass-through). No paga impuesto federal USA sobre ingresos de fuente no americana.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Anonimato total en Wyoming</div>
+                <div class="fn-desc">Wyoming no requiere publicar el nombre del propietario en registros públicos. El dueño no aparece en ningún directorio estatal accesible.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Titular de la S.A. boliviana</div>
+                <div class="fn-desc">Posee el 99% de las acciones de Gastro Holding S.A. Los dividendos que recibe de Bolivia llegan a su cuenta bancaria americana sin tributar en EE.UU.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Préstamos intercompany</div>
+                <div class="fn-desc">Puede prestar capital a la Holding boliviana. Los intereses que recibe son ingreso de la LLC, sin impuesto federal. Los intereses pagados son deducibles en Bolivia.</div>
+              </div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Lo que se realizará</div>
+            <div class="ops-flow">
+              <div class="ops-step"><div class="ops-num">1</div><div class="ops-text"><strong>Mantener cuenta bancaria activa</strong> — en Mercury Bank o Relay. Recibe dividendos y remesas desde Bolivia.</div></div>
+              <div class="ops-step"><div class="ops-num">2</div><div class="ops-text"><strong>Presentar Form 5472 anual</strong> — reporte obligatorio al IRS por transacciones con entidades extranjeras relacionadas. Multa por omisión: $25,000 USD.</div></div>
+              <div class="ops-step"><div class="ops-num">3</div><div class="ops-text"><strong>Suscribir contratos de préstamo</strong> — con la Holding S.A. a tasa LIBOR+2%, registrados ante el Banco Central de Bolivia.</div></div>
+              <div class="ops-step"><div class="ops-num">4</div><div class="ops-text"><strong>Reinvertir o distribuir capital</strong> — los fondos en la LLC pueden reinvertirse en nuevas unidades del grupo o retenerse offshore sin impuesto hasta repatriación.</div></div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Flujo fiscal</div>
+            <div class="fiscal-mini">
+              <div class="fm-row"><div class="fm-label">Dividendos recibidos de Bolivia</div><div class="fm-value pos">Bs. 261,000 / año</div></div>
+              <div class="fm-row"><div class="fm-label">Retención en Bolivia (12.5%)</div><div class="fm-value neg">– Bs. 32,625</div></div>
+              <div class="fm-row"><div class="fm-label">Impuesto federal USA</div><div class="fm-value gld">$0 (fuente no americana)</div></div>
+              <div class="fm-row"><div class="fm-label">Neto disponible en LLC Wyoming</div><div class="fm-value pos">Bs. 228,375 / año</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="connector anim anim-d2"><div class="conn-line"></div><div class="conn-label">Consultor estratégico designado</div><div class="conn-arrow"></div></div>
+
+  <!-- ─── NIVEL 1.5: NEXUS INFINITY ─── -->
+  <div class="level-nexus anim anim-d2">
+    <div class="company-card acc-ink" onclick="toggle(this)">
+      <div class="card-header">
+        <div class="ch-left">
+          <div class="nc-tag">NIVEL 1.5 · CONSULTOR ESTRATÉGICO INTERNACIONAL</div>
+          <div class="nc-name" style="font-size:18px;">Nexus Infinity Corporation</div>
+          <div class="nc-sub">Consultor corporativo &amp; fiscal · 50 años de experiencia · Estructuración de holdings · Management internacional</div>
+          <div class="nc-pills">
+            <span class="pill pill-ink">Consultoría estructural</span>
+            <span class="pill pill-ink">Fee management 1%</span>
+            <span class="pill pill-gold">Deducible en Bolivia</span>
+            <span class="pill pill-muted">Due diligence</span>
+          </div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="card-body">
+        <div class="card-body-inner">
+          <div class="cb-section">
+            <div class="cb-section-title">¿Qué hace y cómo funciona?</div>
+            <div class="fn-grid">
+              <div class="fn-item">
+                <div class="fn-title">Diseño de la estructura</div>
+                <div class="fn-desc">Diseña y supervisa toda la arquitectura corporativa: constitución de entidades, redacción de contratos, precio de transferencia y cumplimiento fiscal en Bolivia y EE.UU.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Fee de consultoría (1%)</div>
+                <div class="fn-desc">Cobra el 1% sobre ventas brutas de cada operadora por servicios continuos de management y asesoría fiscal. Este fee es gasto 100% deducible en Bolivia.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Representación internacional</div>
+                <div class="fn-desc">Puede actuar como representante de la LLC Wyoming ante entidades bolivianas, Fundempresa, SIN, BCB y ASFI, facilitando trámites al propietario.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Supervisión de contratos</div>
+                <div class="fn-desc">Revisa y certifica que los contratos intercompany reflejen valores de mercado defensibles ante el SIN, minimizando el riesgo de impugnación fiscal.</div>
+              </div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Lo que se realizará</div>
+            <div class="ops-flow">
+              <div class="ops-step"><div class="ops-num">1</div><div class="ops-text"><strong>Auditoría inicial</strong> — revisión de empresas existentes, pasivos fiscales latentes y estructura óptima de reestructuración.</div></div>
+              <div class="ops-step"><div class="ops-num">2</div><div class="ops-text"><strong>Redacción de 3 contratos intercompany</strong> — Licencia de Marca, Servicios de Administración y Préstamo Intercompany con valores de mercado documentados.</div></div>
+              <div class="ops-step"><div class="ops-num">3</div><div class="ops-text"><strong>Constitución y registro</strong> — acompañamiento en la creación de todas las SRLs y la S.A. ante Fundempresa, SIN y SENAPI.</div></div>
+              <div class="ops-step"><div class="ops-num">4</div><div class="ops-text"><strong>Monitoreo fiscal anual</strong> — revisión de declaraciones IUE, IT, IVA y Form 5472. Alerta ante cambios en normativa boliviana o americana.</div></div>
+              <div class="ops-step"><div class="ops-num">5</div><div class="ops-text"><strong>Expansión y nuevas unidades</strong> — asesoría para incorporar nuevos restaurantes a la estructura con mínima carga tributaria adicional.</div></div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Impacto fiscal de Nexus Infinity</div>
+            <div class="fiscal-mini">
+              <div class="fm-row"><div class="fm-label">Fee 1% sobre ventas (3 ops.)</div><div class="fm-value neg">– Bs. 42,000 / año</div></div>
+              <div class="fm-row"><div class="fm-label">Reducción en base IUE (25%)</div><div class="fm-value pos">+ Bs. 10,500 ahorro</div></div>
+              <div class="fm-row"><div class="fm-label">Ahorro estructural gestionado</div><div class="fm-value pos">Bs. 102,000 / año</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="connector anim anim-d2"><div class="conn-line"></div><div class="conn-label">Accionista mayoritario 99%</div><div class="conn-arrow"></div></div>
+
+  <!-- ─── NIVEL 2: HOLDING S.A. ─── -->
+  <div class="level-holding anim anim-d3">
+    <div class="company-card acc-teal" onclick="toggle(this)">
+      <div class="card-header">
+        <div class="ch-left">
+          <div class="nc-tag">NIVEL 2 · HOLDING BOLIVIA · S.A.</div>
+          <div class="nc-name">Gastro Holding S.A.</div>
+          <div class="nc-sub">La Paz, Bolivia · Sociedad Anónima · No opera restaurantes · Consolida el grupo</div>
+          <div class="nc-pills">
+            <span class="pill pill-teal">IUE 25% utilidades netas</span>
+            <span class="pill pill-muted">Recibe dividendos</span>
+            <span class="pill pill-muted">Cobra fee admin 2%</span>
+            <span class="pill pill-muted">Sustancia económica real</span>
+          </div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="card-body">
+        <div class="card-body-inner">
+          <div class="cb-section">
+            <div class="cb-section-title">¿Qué hace y cómo funciona?</div>
+            <div class="fn-grid">
+              <div class="fn-item">
+                <div class="fn-title">Accionista de todas las SRLs</div>
+                <div class="fn-desc">Posee el 99% de cada SRL subsidiaria (Marca, Activos, Compras, Tech y Operadoras). Recibe dividendos de todas sin pagar IUE adicional sobre esos dividendos en Bolivia.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Cobra fee de administración (2%)</div>
+                <div class="fn-desc">Presta servicios de coordinación, RRHH, contabilidad y dirección estratégica a cada operadora. Cobra el 2% de ventas brutas por operadora como gasto deducible de ellas.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Sustancia económica real</div>
+                <div class="fn-desc">Debe tener oficina real, al menos un director activo, reuniones de directorio documentadas y actividad efectiva. El SIN requiere esto para aceptar los contratos intercompany.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Canal de remesas</div>
+                <div class="fn-desc">Centraliza el flujo hacia la LLC Wyoming mediante dividendos o repago de préstamos intercompany, optimizando la retención del 12.5% al exterior.</div>
+              </div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Lo que se realizará</div>
+            <div class="ops-flow">
+              <div class="ops-step"><div class="ops-num">1</div><div class="ops-text"><strong>Constitución como S.A.</strong> — ante Fundempresa La Paz, con la LLC Wyoming como accionista 99% y un socio boliviano minoritario (1%) si la regulación lo requiere.</div></div>
+              <div class="ops-step"><div class="ops-num">2</div><div class="ops-text"><strong>Abrir oficina real</strong> — con dirección registrada, teléfono y al menos un empleado (gerente administrativo). Documentar con contratos de arrendamiento y planilla.</div></div>
+              <div class="ops-step"><div class="ops-num">3</div><div class="ops-text"><strong>Firmar contratos de administración</strong> — con cada operadora. El fee del 2% debe estar respaldado con informes de gestión mensuales.</div></div>
+              <div class="ops-step"><div class="ops-num">4</div><div class="ops-text"><strong>Recibir y gestionar dividendos</strong> — de las 5 SRLs subsidiarias. Consolidar los resultados del grupo y tomar decisiones de reinversión o remesa.</div></div>
+              <div class="ops-step"><div class="ops-num">5</div><div class="ops-text"><strong>Registrar préstamos ante el BCB</strong> — los contratos de préstamo con la LLC Wyoming deben registrarse en el Banco Central para ser válidos fiscalmente.</div></div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Flujo fiscal consolidado (3 operadoras)</div>
+            <div class="fiscal-mini">
+              <div class="fm-row"><div class="fm-label">Dividendos recibidos (3 ops.)</div><div class="fm-value pos">Bs. 793,500 / año</div></div>
+              <div class="fm-row"><div class="fm-label">Fee administración cobrado (2%)</div><div class="fm-value pos">Bs. 84,000 / año</div></div>
+              <div class="fm-row"><div class="fm-label">IUE 25% sobre utilidades propias</div><div class="fm-value neg">– Bs. 21,000 / año</div></div>
+              <div class="fm-row"><div class="fm-label">Remesas netas a LLC Wyoming</div><div class="fm-value pos">Bs. ~690,000 / año</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAN CONNECTOR -->
+  <div class="fan-connector anim anim-d3">
+    <svg viewBox="0 0 900 48" preserveAspectRatio="none">
+      <defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M2 1L8 5L2 9" fill="none" stroke="rgba(0,0,0,0.22)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </marker>
+      </defs>
+      <line x1="450" y1="0" x2="450" y2="20" stroke="rgba(0,0,0,0.15)" stroke-width="1"/>
+      <path d="M90,48 Q90,20 450,20"   fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="1" marker-end="url(#ah)"/>
+      <path d="M270,48 Q270,28 450,20" fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="1" marker-end="url(#ah)"/>
+      <line x1="450" y1="20" x2="450" y2="48" stroke="rgba(0,0,0,0.12)" stroke-width="1" marker-end="url(#ah)"/>
+      <path d="M630,48 Q630,28 450,20" fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="1" marker-end="url(#ah)"/>
+      <path d="M810,48 Q810,20 450,20"  fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="1" marker-end="url(#ah)"/>
+      <text x="450" y="13" text-anchor="middle" font-size="8" fill="rgba(0,0,0,0.2)" font-family="JetBrains Mono, monospace" letter-spacing="1">CONTRATOS INTERCOMPANY — GASTOS DEDUCIBLES EN OPERADORAS</text>
+    </svg>
+  </div>
+
+  <!-- ─── NIVEL 3: 5 SRLs ─── -->
+  <div class="level-srls anim anim-d4">
+
+    <!-- MARCA -->
+    <div class="company-card acc-blue" onclick="toggle(this)">
+      <div class="card-header">
+        <div class="ch-left">
+          <div class="nc-tag">SRL · MARCA</div>
+          <div class="nc-name">Gastro Marca SRL</div>
+          <div class="nc-sub">Intangibles · IP · Royalties</div>
+          <div class="nc-pills">
+            <span class="pill pill-blue">Royalty 3–6%</span>
+            <span class="pill pill-muted">SENAPI</span>
+          </div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="card-body">
+        <div class="card-body-inner">
+          <div class="cb-section">
+            <div class="cb-section-title">Función</div>
+            <div class="fn-grid fn-grid-1">
+              <div class="fn-item">
+                <div class="fn-title">Propietaria de todos los intangibles</div>
+                <div class="fn-desc">Titular registrada ante SENAPI de las marcas comerciales, logos, nombre del restaurante, recetas estandarizadas, manuales operativos y secretos comerciales.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Cobra royalty a cada operadora</div>
+                <div class="fn-desc">Suscribe contrato de licencia con cada Operadora SRL. Royalty del 3–6% sobre ventas brutas. Es gasto 100% deducible en las operadoras, reduciendo su IUE.</div>
+              </div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Lo que se realizará</div>
+            <div class="ops-flow">
+              <div class="ops-step"><div class="ops-num">1</div><div class="ops-text"><strong>Registrar marcas en SENAPI</strong> — logo, nombre comercial, diseño de local. Sin este paso, el royalty no es deducible.</div></div>
+              <div class="ops-step"><div class="ops-num">2</div><div class="ops-text"><strong>Traspasar intangibles existentes</strong> — de empresas previas a esta SRL mediante contrato de cesión valorado.</div></div>
+              <div class="ops-step"><div class="ops-num">3</div><div class="ops-text"><strong>Firmar contratos de licencia</strong> — con cada operadora. Nexus Infinity establece el % defendible ante el SIN.</div></div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Flujo fiscal</div>
+            <div class="fiscal-mini">
+              <div class="fm-row"><div class="fm-label">Royalty 4% · 3 ops.</div><div class="fm-value pos">Bs. 168,000 / año</div></div>
+              <div class="fm-row"><div class="fm-label">IUE 25%</div><div class="fm-value neg">– Bs. 42,000</div></div>
+              <div class="fm-row"><div class="fm-label">Neto → dividendo Holding</div><div class="fm-value pos">Bs. 126,000</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACTIVOS -->
+    <div class="company-card acc-amber" onclick="toggle(this)">
+      <div class="card-header">
+        <div class="ch-left">
+          <div class="nc-tag">SRL · ACTIVOS</div>
+          <div class="nc-name">Gastro Activos SRL</div>
+          <div class="nc-sub">Inmuebles · equipos · maquinaria</div>
+          <div class="nc-pills">
+            <span class="pill pill-amber">Arriendo 4%</span>
+            <span class="pill pill-muted">Depreciación</span>
+          </div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="card-body">
+        <div class="card-body-inner">
+          <div class="cb-section">
+            <div class="cb-section-title">Función</div>
+            <div class="fn-grid fn-grid-1">
+              <div class="fn-item">
+                <div class="fn-title">Propietaria de todos los activos físicos</div>
+                <div class="fn-desc">Compra y es dueña de locales comerciales, cocinas industriales, muebles, equipos de frío, vajilla y maquinaria. Las operadoras NUNCA son dueñas de activos.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Cobra arriendo a cada operadora</div>
+                <div class="fn-desc">Suscribe contratos de arrendamiento con cada Operadora SRL. La renta del 4% sobre ventas es deducible al 100% en las operadoras.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Genera depreciación fiscal</div>
+                <div class="fn-desc">La depreciación de equipos e inmuebles reduce la base IUE en esta SRL. Doble beneficio: el arriendo es gasto en la operadora, y la depreciación reduce el ingreso en Activos.</div>
+              </div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Lo que se realizará</div>
+            <div class="ops-flow">
+              <div class="ops-step"><div class="ops-num">1</div><div class="ops-text"><strong>Transferir activos existentes</strong> — equipos y locales de las empresas actuales a esta SRL mediante contratos de compraventa o aporte de capital.</div></div>
+              <div class="ops-step"><div class="ops-num">2</div><div class="ops-text"><strong>Registrar contratos de arrendamiento</strong> — ante notario, con valor de mercado documentado (cotizaciones de inmobiliarias comparables).</div></div>
+              <div class="ops-step"><div class="ops-num">3</div><div class="ops-text"><strong>Llevar tabla de depreciación</strong> — por cada activo según vida útil establecida por el SIN. Registrar en balance anual.</div></div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Flujo fiscal</div>
+            <div class="fiscal-mini">
+              <div class="fm-row"><div class="fm-label">Arriendo 4% · 3 ops.</div><div class="fm-value pos">Bs. 168,000 / año</div></div>
+              <div class="fm-row"><div class="fm-label">Depreciación equipos</div><div class="fm-value neg">– Bs. 90,000</div></div>
+              <div class="fm-row"><div class="fm-label">IUE 25% base reducida</div><div class="fm-value neg">– Bs. 19,500</div></div>
+              <div class="fm-row"><div class="fm-label">Neto → dividendo Holding</div><div class="fm-value pos">Bs. 58,500</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- OPERADORAS -->
+    <div class="company-card acc-coral" onclick="toggle(this)">
+      <div class="card-header">
+        <div class="ch-left">
+          <div class="nc-tag">SRL · OPERADORAS × 3</div>
+          <div class="nc-name">Ops. Operadora SRL</div>
+          <div class="nc-sub">Zona Sur · Miraflores · El Alto</div>
+          <div class="nc-pills">
+            <span class="pill pill-coral">Factura cliente</span>
+            <span class="pill pill-muted">IUE reducido</span>
+            <span class="pill pill-muted">IT 3%</span>
+          </div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="card-body">
+        <div class="card-body-inner">
+          <div class="cb-section">
+            <div class="cb-section-title">Función</div>
+            <div class="fn-grid fn-grid-1">
+              <div class="fn-item">
+                <div class="fn-title">Única entidad que factura al cliente</div>
+                <div class="fn-desc">Es la empresa que emite facturas a los consumidores finales del restaurante. Tiene NIT activo, planilla de empleados, registro sanitario y licencia de funcionamiento.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Paga todos los fees intercompany</div>
+                <div class="fn-desc">Paga royalty a Marca SRL, arriendo a Activos SRL, fee tech a Tech SRL, fee admin a Holding, compras a Compras SRL y fee consultoría a Nexus Infinity. Todos deducibles.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Blindaje legal entre restaurantes</div>
+                <div class="fn-desc">Cada restaurante es una SRL separada. Un accidente, demanda laboral o deuda de un restaurante no contamina los otros ni la Holding. Separación jurídica total.</div>
+              </div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Lo que se realizará</div>
+            <div class="ops-flow">
+              <div class="ops-step"><div class="ops-num">1</div><div class="ops-text"><strong>Crear 1 SRL por restaurante</strong> — cada una con NIT, licencia de funcionamiento y registro ante Impuestos Nacionales.</div></div>
+              <div class="ops-step"><div class="ops-num">2</div><div class="ops-text"><strong>Reconvertir empresas existentes</strong> — si ya hay una empresa por restaurante, adecuarla a la estructura. Si era una sola empresa, dividirla en 3.</div></div>
+              <div class="ops-step"><div class="ops-text"><strong>Suscribir contratos con Holding y SRLs</strong> — royalty, arriendo, fee admin, fee tech y fee Nexus. Todos notariados.</div><div class="ops-num">3</div></div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Flujo fiscal (1 operadora)</div>
+            <div class="fiscal-mini">
+              <div class="fm-row"><div class="fm-label">Ventas brutas</div><div class="fm-value pos">Bs. 1,400,000</div></div>
+              <div class="fm-row"><div class="fm-label">Total fees deducibles (18%)</div><div class="fm-value neg">– Bs. 252,000</div></div>
+              <div class="fm-row"><div class="fm-label">Base IUE real</div><div class="fm-value neu">Bs. 334,000</div></div>
+              <div class="fm-row"><div class="fm-label">IUE 25%</div><div class="fm-value neg">– Bs. 83,500</div></div>
+              <div class="fm-row"><div class="fm-label">Utilidad neta</div><div class="fm-value pos">Bs. 264,500</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPRAS -->
+    <div class="company-card acc-green" onclick="toggle(this)">
+      <div class="card-header">
+        <div class="ch-left">
+          <div class="nc-tag">SRL · COMPRAS</div>
+          <div class="nc-name">Gastro Compras SRL</div>
+          <div class="nc-sub">Central de insumos · proveedores</div>
+          <div class="nc-pills">
+            <span class="pill pill-green">Margen gestión</span>
+            <span class="pill pill-muted">IVA centralizado</span>
+          </div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="card-body">
+        <div class="card-body-inner">
+          <div class="cb-section">
+            <div class="cb-section-title">Función</div>
+            <div class="fn-grid fn-grid-1">
+              <div class="fn-item">
+                <div class="fn-title">Central de compras del grupo</div>
+                <div class="fn-desc">Compra todos los insumos (alimentos, bebidas, empaques, limpieza) en nombre de todos los restaurantes. Negocia precios de volumen que individualmente no serían posibles.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Centraliza el crédito fiscal IVA</div>
+                <div class="fn-desc">Toda la facturación de compras se concentra aquí. El IVA crédito fiscal se maximiza y gestiona eficientemente antes de distribuir los insumos a las operadoras.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Cobra margen de gestión</div>
+                <div class="fn-desc">Revende los insumos a las operadoras con un pequeño margen de gestión del 2–3%. Ese margen es ingreso de Compras SRL y gasto deducible en cada operadora.</div>
+              </div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Lo que se realizará</div>
+            <div class="ops-flow">
+              <div class="ops-step"><div class="ops-num">1</div><div class="ops-text"><strong>Centralizar relación con proveedores</strong> — todos los contratos con distribuidores de alimentos y bebidas se firman con esta SRL, no con las operadoras.</div></div>
+              <div class="ops-step"><div class="ops-num">2</div><div class="ops-text"><strong>Implementar sistema de distribución interna</strong> — facturación intercompany de insumos desde Compras SRL hacia cada operadora.</div></div>
+              <div class="ops-step"><div class="ops-num">3</div><div class="ops-text"><strong>Gestión de crédito fiscal IVA</strong> — compensación mensual del IVA crédito acumulado contra el IVA débito del grupo.</div></div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Beneficio económico</div>
+            <div class="fiscal-mini">
+              <div class="fm-row"><div class="fm-label">Ahorro por volumen en compras (est. 8%)</div><div class="fm-value pos">Bs. 117,600 / año</div></div>
+              <div class="fm-row"><div class="fm-label">Margen gestión cobrado</div><div class="fm-value pos">Bs. 29,400 / año</div></div>
+              <div class="fm-row"><div class="fm-label">IVA crédito recuperado</div><div class="fm-value pos">Bs. 63,700 / año</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TECNOLOGÍA -->
+    <div class="company-card acc-purple" onclick="toggle(this)">
+      <div class="card-header">
+        <div class="ch-left">
+          <div class="nc-tag">SRL · TECNOLOGÍA</div>
+          <div class="nc-name">Gastro Tech SRL</div>
+          <div class="nc-sub">Apps · delivery · POS · software</div>
+          <div class="nc-pills">
+            <span class="pill pill-purple">Fee tech 3%</span>
+            <span class="pill pill-muted">Licencia software</span>
+          </div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="card-body">
+        <div class="card-body-inner">
+          <div class="cb-section">
+            <div class="cb-section-title">Función</div>
+            <div class="fn-grid fn-grid-1">
+              <div class="fn-item">
+                <div class="fn-title">Dueña de toda la tecnología del grupo</div>
+                <div class="fn-desc">Propietaria del software POS, apps de pedidos, plataforma de delivery propio, sistemas de reservas, CRM de clientes y bases de datos. Activos intangibles de alto valor creciente.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Cobra fee tecnológico (3%)</div>
+                <div class="fn-desc">Licencia el uso de toda su tecnología a cada operadora mediante contrato de licencia de software. El fee del 3% es gasto 100% deducible en cada operadora.</div>
+              </div>
+              <div class="fn-item">
+                <div class="fn-title">Integración con plataformas externas</div>
+                <div class="fn-desc">Negocia con PedidosYa, Uber Eats y plataformas locales de delivery en nombre de todos los restaurantes, obteniendo mejores comisiones por volumen.</div>
+              </div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Lo que se realizará</div>
+            <div class="ops-flow">
+              <div class="ops-step"><div class="ops-num">1</div><div class="ops-text"><strong>Desarrollar o adquirir el software POS</strong> — sistema de punto de venta unificado para todos los restaurantes. Registrar como activo intangible.</div></div>
+              <div class="ops-step"><div class="ops-num">2</div><div class="ops-text"><strong>Crear plataforma de delivery propio</strong> — reducir dependencia de terceros. Los pedidos directos generan mayor margen y los datos del cliente quedan en el grupo.</div></div>
+              <div class="ops-step"><div class="ops-num">3</div><div class="ops-text"><strong>Firmar contratos de licencia</strong> — con cada operadora. Fee del 3% documentado con métricas de uso y valor de mercado comparable.</div></div>
+              <div class="ops-step"><div class="ops-num">4</div><div class="ops-text"><strong>Gestionar datos y CRM</strong> — base de datos centralizada de clientes, historial de pedidos y programas de fidelidad. Activo estratégico del grupo.</div></div>
+            </div>
+          </div>
+          <div class="cb-section">
+            <div class="cb-section-title">Flujo fiscal</div>
+            <div class="fiscal-mini">
+              <div class="fm-row"><div class="fm-label">Fee tech 3% · 3 ops.</div><div class="fm-value pos">Bs. 126,000 / año</div></div>
+              <div class="fm-row"><div class="fm-label">IUE 25%</div><div class="fm-value neg">– Bs. 31,500</div></div>
+              <div class="fm-row"><div class="fm-label">Neto → dividendo Holding</div><div class="fm-value pos">Bs. 94,500</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /level-srls -->
+
+</div><!-- /flow-wrapper -->
+
+<!-- ══════════════════════════════════════
+     02 · MÉTRICAS
+══════════════════════════════════════ -->
+<div class="sec-title" style="margin-top:52px;">02 · Métricas consolidadas estimadas · 3 operadoras</div>
+<div class="metrics-grid">
+  <div class="metric-card">
+    <div class="m-label">Venta bruta anual</div>
+    <div class="m-value">Bs. 4.2M</div>
+    <div class="m-note">~$600K USD · 3 restaurantes</div>
+  </div>
+  <div class="metric-card">
+    <div class="m-label">Royalty + fees deducibles</div>
+    <div class="m-value" style="color:var(--amber);">Bs. 588K</div>
+    <div class="m-note">14% ventas · incluye fee Nexus Infinity</div>
+  </div>
+  <div class="metric-card">
+    <div class="m-label">Ahorro IUE estimado</div>
+    <div class="m-value" style="color:var(--green);">Bs. 102K</div>
+    <div class="m-note">vs. estructura sin holding</div>
+  </div>
+  <div class="metric-card">
+    <div class="m-label">Impuesto efectivo grupo</div>
+    <div class="m-value" style="color:var(--teal);">~13%</div>
+    <div class="m-note">vs. 25% sin optimización</div>
+  </div>
+</div>
+
+<!-- BARRAS -->
+<div class="flow-svg-wrap" style="margin-bottom:32px;">
+  <div class="sec-title" style="margin-bottom:12px;">Comparación carga tributaria efectiva · 1 operadora · Bs. 1.4M ventas</div>
+  <div class="compare-bar">
+    <div class="bar-row">
+      <div class="bar-label">Sin estructura</div>
+      <div class="bar-track"><div class="bar-fill old" id="barOld" style="width:0%">Bs. 140,000 IUE</div></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label">Con Holding + Nexus</div>
+      <div class="bar-track"><div class="bar-fill new" id="barNew" style="width:0%">Bs. 83,500 IUE</div></div>
+    </div>
+  </div>
+  <p style="font-size:10px;color:var(--text3);margin-top:10px;font-family:var(--font-mono);">
+    Ahorro: Bs. 56,500 / año por operadora · 40% menos de IUE pagado · Fee Nexus Infinity Corporation incluido y deducible
+  </p>
+</div>
+
+<!-- ══════════════════════════════════════
+     03 · FLUJO FISCAL
+══════════════════════════════════════ -->
+<div class="sec-title">03 · Flujo fiscal inteligente · 1 operadora · Bs. 1.4M ventas anuales</div>
+<div class="fiscal-card" style="margin-bottom:40px;">
+  <div class="fiscal-header">
+    <h3>Cascada de deducciones — Operadora Zona Sur SRL</h3>
+    <span>Ejercicio fiscal 2025 · Asesorado por Nexus Infinity Corporation</span>
+  </div>
+  <div class="fiscal-row"><div class="fr-label">Ventas brutas</div><div class="fr-value pos">Bs. 1,400,000</div><div class="fr-note">Facturación directa al consumidor final con NIT activo</div></div>
+  <div class="fiscal-row"><div class="fr-label">— Costo de mercadería (35%)</div><div class="fr-value neg">– Bs. 490,000</div><div class="fr-note">Compras vía Gastro Compras SRL · IVA crédito centralizado</div></div>
+  <div class="fiscal-row"><div class="fr-label">— Planilla y RRHH (25%)</div><div class="fr-value neg">– Bs. 350,000</div><div class="fr-note">Personal directo de la operadora · beneficios sociales incluidos</div></div>
+  <div class="fiscal-row"><div class="fr-label">— Arriendo de activos (4%)</div><div class="fr-value neg">– Bs. 56,000</div><div class="fr-note">Pagado a Gastro Activos SRL · contrato registrado · 100% deducible</div></div>
+  <div class="fiscal-row"><div class="fr-label">— Royalty de marca (4%)</div><div class="fr-value neg">– Bs. 56,000</div><div class="fr-note">Pagado a Gastro Marca SRL · contrato de licencia · 100% deducible</div></div>
+  <div class="fiscal-row"><div class="fr-label">— Fee tecnología (3%)</div><div class="fr-value neg">– Bs. 42,000</div><div class="fr-note">Pagado a Gastro Tech SRL · licencia software + delivery · 100% deducible</div></div>
+  <div class="fiscal-row"><div class="fr-label">— Fee administración (2%)</div><div class="fr-value neg">– Bs. 28,000</div><div class="fr-note">Pagado a Gastro Holding S.A. · contrato de servicios · 100% deducible</div></div>
+  <div class="fiscal-row nexus-row"><div class="fr-label" style="font-weight:500;">— Fee Nexus Infinity Corporation (1%)</div><div class="fr-value neg">– Bs. 14,000</div><div class="fr-note">Consultoría corporativa &amp; fiscal · Management estratégico · 100% deducible</div></div>
+  <div class="fiscal-row"><div class="fr-label">— Depreciación equipos</div><div class="fr-value neg">– Bs. 30,000</div><div class="fr-note">Gasto no monetario · reduce base sin salida de caja</div></div>
+  <div class="fiscal-row highlight"><div class="fr-label" style="font-weight:500;color:var(--text);">Base imponible IUE real</div><div class="fr-value base">Bs. 334,000</div><div class="fr-note" style="color:var(--text2);">Sin estructura la base sería ≈ Bs. 560,000 — ahorro en base: Bs. 226,000</div></div>
+  <div class="fiscal-row"><div class="fr-label">IUE 25% sobre base real</div><div class="fr-value neg">– Bs. 83,500</div><div class="fr-note">vs. Bs. 140,000 sin estructura · ahorro directo: Bs. 56,500 / año</div></div>
+  <div class="fiscal-row"><div class="fr-label">IT 3% (Imp. Transacciones)</div><div class="fr-value neu">Compensado</div><div class="fr-note">El IT pagado se compensa contra el IUE · resultado neto Bs. 0 adicional</div></div>
+  <div class="fiscal-row"><div class="fr-label">IVA 13%</div><div class="fr-value neu">Neutro</div><div class="fr-note">Se recupera vía crédito fiscal · centralizado en Gastro Compras SRL</div></div>
+  <div class="fiscal-row total"><div class="fr-label" style="font-weight:500;color:var(--text);">Utilidad neta operadora</div><div class="fr-value pos">Bs. 264,500</div><div class="fr-note" style="color:var(--text2);">Sube como dividendo a la Holding S.A. — libre de impuesto adicional en Bolivia</div></div>
+  <div class="fiscal-row"><div class="fr-label">Remesa a LLC Wyoming</div><div class="fr-value neg">Ret. 12.5%</div><div class="fr-note">Se planifica con préstamo intercompany para diferir o reducir la retención al exterior</div></div>
+  <div class="fiscal-row total" style="background:rgba(122,92,20,0.04);border-top:1px solid var(--gold-line);"><div class="fr-label" style="font-weight:500;color:var(--text);">Efectivo en LLC Wyoming</div><div class="fr-value" style="color:var(--gold);">$0 impuesto USA</div><div class="fr-note" style="color:var(--text2);">Disregarded entity · ingresos de fuente no americana · sin FDAP · sin ECI</div></div>
+</div>
+
+<!-- ══════════════════════════════════════
+     04 · CONTRATOS + PASOS
+══════════════════════════════════════ -->
+<div class="two-col">
+  <div>
+    <div class="sec-title">04 · Contratos intercompany obligatorios</div>
+    <div class="three-col" style="gap:12px;">
+      <div class="contract-card acc-blue">
+        <div class="cc-num" style="color:var(--blue)">01</div>
+        <div class="cc-title">Licencia de Marca</div>
+        <div class="cc-sub">Gastro Marca SRL → cada Operadora SRL</div>
+        <div class="cc-detail">Royalty 3–6% sobre ventas brutas. Marca, recetas, estándares y manual operativo. Renovación anual. Nexus Infinity establece el % defendible ante el SIN.</div>
+        <div class="nc-pills" style="margin-top:10px;"><span class="pill pill-blue">Deducible 100%</span><span class="pill pill-muted">Registro SENAPI</span></div>
+      </div>
+      <div class="contract-card acc-amber">
+        <div class="cc-num" style="color:var(--amber)">02</div>
+        <div class="cc-title">Servicios de Admin</div>
+        <div class="cc-sub">Holding S.A. + Nexus Infinity → Operadoras</div>
+        <div class="cc-detail">Fee fijo mensual + variable. Cubre RRHH, contabilidad, marketing y consultoría estratégica. Debe acreditar servicios reales con informes mensuales.</div>
+        <div class="nc-pills" style="margin-top:10px;"><span class="pill pill-amber">KPIs definidos</span><span class="pill pill-muted">Evidencia real</span></div>
+      </div>
+      <div class="contract-card acc-green">
+        <div class="cc-num" style="color:var(--green)">03</div>
+        <div class="cc-title">Préstamo Intercompany</div>
+        <div class="cc-sub">LLC Wyoming → Gastro Holding S.A.</div>
+        <div class="cc-detail">Capital a tasa LIBOR+2%. Intereses deducibles en Bolivia. Permite diferir la retención 12.5% y financiar expansión sin tributar dividendo. Registrar ante BCB.</div>
+        <div class="nc-pills" style="margin-top:10px;"><span class="pill pill-green">Intereses deducibles</span><span class="pill pill-muted">LIBOR+2%</span></div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="sec-title">05 · Hoja de ruta — próximos pasos</div>
+    <div class="steps-list">
+      <div class="step-item"><div class="step-num">01</div><div><div class="s-title">Auditoría inicial</div><div class="s-desc">Nexus Infinity audita empresas existentes, evalúa pasivos fiscales latentes y diseña el plan de reestructuración óptimo.</div></div></div>
+      <div class="step-item"><div class="step-num">02</div><div><div class="s-title">Registrar marcas en SENAPI</div><div class="s-desc">A nombre de Gastro Marca SRL. Sin registro, el contrato de royalty no tiene sustento legal ante el SIN.</div></div></div>
+      <div class="step-item"><div class="step-num">03</div><div><div class="s-title">Constituir las 5 SRLs + S.A.</div><div class="s-desc">Marca, Activos, Operadoras, Compras y Tecnología. Socio: la Holding S.A. en cada una. Nexus Infinity acompaña ante Fundempresa.</div></div></div>
+      <div class="step-item"><div class="step-num">04</div><div><div class="s-title">Redactar los 3 contratos</div><div class="s-desc">Licencia, Servicios y Préstamo intercompany con valores de mercado defensibles. Notariado en Bolivia. Revisados por Nexus Infinity.</div></div></div>
+      <div class="step-item"><div class="step-num">05</div><div><div class="s-title">Abrir cuenta bancaria LLC Wyoming</div><div class="s-desc">Mercury o Relay para no residentes. Requiere EIN del IRS. Trámite remoto en 2–4 semanas.</div></div></div>
+      <div class="step-item"><div class="step-num">06</div><div><div class="s-title">Monitoreo fiscal anual</div><div class="s-desc">Nexus Infinity supervisa IUE, IT, IVA y Form 5472. Alerta ante cambios normativos en Bolivia o EE.UU.</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     06 · ADVERTENCIAS
+══════════════════════════════════════ -->
+<div class="sec-title" style="margin-top:48px;">06 · Advertencias legales y fiscales críticas</div>
+<div class="warnings-grid">
+  <div class="warn-card"><div class="w-icon">⚡</div><div class="w-title">Precios de transferencia</div><div class="w-text">Bolivia no tiene legislación robusta de transfer pricing, pero el SIN puede impugnar royalties y fees que no reflejen valores de mercado. Documentar comparables.</div></div>
+  <div class="warn-card"><div class="w-icon">⚡</div><div class="w-title">Sustancia económica real</div><div class="w-text">La Holding S.A. debe tener oficina, empleado y actividad real demostrable. Las holdings fantasma son crecientemente cuestionadas por el SIN desde 2022.</div></div>
+  <div class="warn-card"><div class="w-icon">⚡</div><div class="w-title">FATCA y Form 5472</div><div class="w-text">La LLC con dueño extranjero tiene obligaciones de reporte con el IRS. El Form 5472 es anual. Incumplimiento: multa de $25,000 USD por año.</div></div>
+  <div class="warn-card"><div class="w-icon">⚡</div><div class="w-title">Retención 12.5% remesas</div><div class="w-text">Todo pago al exterior desde Bolivia tiene retención del 12.5%. Se planifica con préstamos intercompany para diferirla, no para eliminarla.</div></div>
+  <div class="warn-card"><div class="w-icon">⚡</div><div class="w-title">Royalty defendible</div><div class="w-text">El SIN acepta royalties del 3–6% sobre ventas en restaurantes. Por encima del 6% se requiere estudio de valoración de marca independiente.</div></div>
+  <div class="warn-card"><div class="w-icon">⚡</div><div class="w-title">Registro ASFI + BCB</div><div class="w-text">Los contratos de préstamo con el exterior deben registrarse ante el Banco Central de Bolivia (BCB) para ser válidos como gasto deducible.</div></div>
+</div>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-logo">
+      <svg viewBox="0 0 16 16" fill="none" width="17" height="17">
+        <path d="M2 13V3l5 7V3" stroke="#c9a84c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M10.5 8c0-1.38 1.12-2.5 2.5-2.5" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M13 5.5c1.38 0 2.5 1.12 2.5 2.5S14.38 10.5 13 10.5c-1.38 0-2.5-1.12-2.5-2.5" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M10.5 10.5c0 1.38 1.12 2.5 2.5 2.5" stroke="#c9a84c" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <div class="fb-name">Nexus <span>Infinity</span> Corporation</div>
+      <div class="fb-tag">Corporate &amp; Tax Consultant · Holding Structures · Bolivia &amp; International · 50 Years of Experience</div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Gastro Holdings LLC · Estructura corporativa Bolivia · Documento confidencial</span>
+    <span>Elaborado por Nexus Infinity Corporation · No constituye asesoría fiscal formal</span>
+    <span>La Paz, Bolivia · 2025</span>
+  </div>
+</footer>
+
+<script>
+function toggle(card) {
+  const isOpen = card.classList.contains('open');
+  card.classList.toggle('open', !isOpen);
+}
+
+function animateBars() {
+  const o = document.getElementById('barOld'), n = document.getElementById('barNew');
+  if (!o || !n) return;
+  if (o.closest('.compare-bar').getBoundingClientRect().top < window.innerHeight * 1.1) {
+    o.style.width = '100%'; n.style.width = '60%';
+    window.removeEventListener('scroll', animateBars);
+  }
+}
+window.addEventListener('scroll', animateBars);
+setTimeout(animateBars, 700);
+</script>
+</body>
+</html>
